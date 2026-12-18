@@ -1,5 +1,5 @@
 import { Page } from "@playwright/test";
-import { LoginPage } from "../pages/LoginOage";
+import { LoginPage } from "./LoginPage";
 import { InventoryPage } from "../pages/InventoryPage";
 
 export class PageFactory {
